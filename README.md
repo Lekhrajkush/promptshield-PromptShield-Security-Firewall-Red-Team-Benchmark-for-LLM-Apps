@@ -1,0 +1,2 @@
+# promptshield-PromptShield-Security-Firewall-Red-Team-Benchmark-for-LLM-Apps
+PromptShield is a security firewall for LLM applications that mitigates prompt injection, jailbreaks, and sensitive data leaks. Combining layered input filtering, canary-token detection, and output DLP redaction, it provides verifiable protection backed by an automated red-team benchmark evaluating attack success rates, data leakage, 
